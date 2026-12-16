@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://latestvisionopticals.mymiraiin.workers.dev/sitemap.xml
